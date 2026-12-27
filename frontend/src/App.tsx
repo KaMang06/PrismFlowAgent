@@ -11,6 +11,7 @@ import History from './pages/History';
 import TaskManagement from './pages/TaskManagement';
 import Agents from './pages/Agents';
 import KnowledgeBase from './pages/KnowledgeBase';
+import NewsSources from './pages/NewsSources';
 import PluginManagement from './pages/PluginManagement';
 import Settings from './pages/Settings';
 import Login from './pages/Login';
@@ -49,6 +50,7 @@ function App() {
                          <Route path="/tasks" element={<TaskManagement />} />
                          <Route path="/agents" element={<Agents />} />
                          <Route path="/knowledge" element={<KnowledgeBase />} />
+                        <Route path="/news-sources" element={<NewsSources />} />
                          <Route path="/plugins" element={<PluginManagement />} />
                          <Route path="/settings" element={<Settings />} />
                        </Routes>
